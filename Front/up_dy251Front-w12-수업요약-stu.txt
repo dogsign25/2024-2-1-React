@@ -1,0 +1,74 @@
+'25/05/28 <dy251Front> (w12) (수업요약) [myRouter]
+=================================
+# 리액트 라우터(React Router)
+https://reactrouter.com/
+
+---------------------------
+# 리액트 라우터 설치
+npm i react-router-dom
+---------------------------
+[참고] 
+# 삭제
+npm uninstall react-router-dom
+
+# 버전 6 설치
+npm install react-router-dom@6
+================
+c:/Work/WorkReact/react-class/react-ex>
+================
+---------------------------
+# BrowserRouter, Routes, Route
+[실습 12-01]  router [myRouter]
+[실습 12-02]  router [myRouter]: (props 전달)
+
+[실습 12-03]  router [myRouter]: (Link to) 
+링크 누르면 다른 주소로 연결
+================
+# [문법]
+
+# javascript(react)
+e.currentTarget vs. e.target 차이점
+
+e.target: 부모로부터 이벤트가 위임되어 발생하는 자식의 위치
+           내가 클릭한 자식 요소를 반환
+e.currentTarget: 이벤트 핸들러가 부착된 것
+           이벤트가 부착된 부모의 위치를 반환
+           이벤트 함수 걸어둔 태그에만 반응되게 한다
+          (하위 요소가 클릭되는 것을 막아준다)
+
+예제 1)
+const onLogin = (e) => {
+     console.log(e.target);
+     console.log(e.currentTarget);
+};
+
+<li>
+    <button onClick={onLogin}>
+          <span>Event</span>
+    </button>
+</li>
+
+[설명]
+e.target: 자식요소인 span 을 반환
+e.currentTarget: 부모요소인 button 을 반환
+-----------------------
+[문법] router
+
+# BrowserRouter: 
+사용할 컴포넌트의 최상위 컴포넌트를 감싸는 래퍼 컴포넌트(wrapper)
+
+# Link
+페이지가 리로드(reload)되지 않게 자동으로 구현
+주소만 바꾸고 페이지를 새로 불러오지는 않는다
+
+예) <a> 태그
+<ul>
+   <li><a href="/">Home</a></li>
+</ul>
+
+예) Home 누르면 Home 컴포넌트로 라우팅
+<ul>
+   <li><Link to="/">Home</Link></li>
+</ul>
+-----------------------
+-------------------------------------------------------

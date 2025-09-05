@@ -1,0 +1,24 @@
+const productList = {
+    products: [
+      {
+        title: "무릎 담요",
+        price: 17500,
+        id: 101,
+      },
+      {
+        title: "노트북 파우치",
+        price: 29000,
+        id: 102,
+      },
+      {
+        title: "스티커북",
+        price: 29000,
+        id: 103,
+      },
+      {
+        title: "키링",
+        price: 29000,
+        id: 104,
+      },
+    ],
+};

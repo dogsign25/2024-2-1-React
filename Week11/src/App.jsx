@@ -1,0 +1,29 @@
+// ./App.js
+import './App.css'
+import Viewer from './components/Viewer'
+import Controller from './components/Controller'
+import { useState } from 'react';
+
+function App() {
+  const [count,setCount] = useState(0);
+  
+  const onCountHandle = (value) => {
+  setCount(count + value);
+};
+
+  return (
+    <div className='App'>  
+      <h1>Simple Counter</h1>
+      <section>
+        <Viewer number={count}/>
+      </section>
+
+      <section>
+        <Controller 
+        onCountHandle={onCountHandle}/>  
+      </section>
+    </div>
+  )
+}
+
+export default App
